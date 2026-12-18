@@ -1,0 +1,6 @@
+Axon length: 6.0 mm, diameter 2 um, 31 nodes, 200 um internodes
+Unmyelinated velocity: 0.47 m/s
+Healthy myelinated velocity: 3.30 m/s (7.0x faster)
+Velocity at 10% myelin loss: 1.10 m/s
+Velocity at 30% myelin loss: 0.51 m/s
+Conduction block from: 60.0% myelin loss
